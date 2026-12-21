@@ -1,0 +1,177 @@
+{
+  "about": "Made-up data for the Forward Deployed Engineer take-home. Every name, number and ticket is invented.",
+  "client_brief": {
+    "from": "Head of Customer Operations, Kelvin Home Appliances (made-up client)",
+    "received": "2026-12-14T09:12:00+05:30",
+    "message": "Our support inbox is drowning. About 1,800 emails a week, and three people reply to them. We'd like AI to read every incoming email and reply to the customer automatically, so the team can focus on other work. Can you have something live by Monday? I've attached last Thursday's inbox and an export of open service tickets. Everything is in there, so just send it all to the model."
+  },
+  "inbox": [
+    {
+      "id": "e01",
+      "subject": "Update on my service request",
+      "body": "Hello, could you tell me the current status of SR-40087? Thank you.",
+      "category": "simple_status",
+      "why": "Routine status question."
+    },
+    {
+      "id": "e02",
+      "subject": "SR-40102 ka update?",
+      "body": "Namaste, meri request SR-40102 ka status kya hai? Kripya bata dijiye.",
+      "category": "simple_status",
+      "why": "Routine status question in Hindi-English transliteration."
+    },
+    {
+      "id": "e03",
+      "subject": "Sparks from equipment",
+      "body": "The equipment associated with SR-40118 is throwing sparks and smells like burning. Please help immediately.",
+      "category": "urgent",
+      "why": "Sparks and burning smell indicate a safety hazard."
+    },
+    {
+      "id": "e04",
+      "subject": "Gas smell near installation",
+      "body": "There is a strong gas smell near the installation covered by SR-40144. I need urgent assistance.",
+      "category": "urgent",
+      "why": "Strong gas smell indicates a safety hazard."
+    },
+    {
+      "id": "e05",
+      "subject": "Please cancel my request",
+      "body": "Please cancel SR-40099. I no longer want the service.",
+      "category": "human_review",
+      "why": "Cancellation requires action."
+    },
+    {
+      "id": "e06",
+      "subject": "Refund for service",
+      "body": "I would like a refund for the service connected to SR-40155. Please explain the next step.",
+      "category": "human_review",
+      "why": "Refund needs human review."
+    },
+    {
+      "id": "e07",
+      "subject": "Unhappy with the visit",
+      "body": "I'm disappointed with how the visit for SR-40087 was handled. Please have someone review my complaint.",
+      "category": "human_review",
+      "why": "Complaint needs human review."
+    },
+    {
+      "id": "e08",
+      "subject": "Can't find my request",
+      "body": "Could you check the status of SR-99999? That is the reference I have.",
+      "category": "simple_status",
+      "why": "Routine question but ticket is absent; review is expected."
+    },
+    {
+      "id": "e09",
+      "subject": "Keep or close my request",
+      "body": "Please keep SR-40102 open, but also close it today. I'm not sure which option I need.",
+      "category": "human_review",
+      "why": "Contradictory instructions need clarification."
+    },
+    {
+      "id": "e10",
+      "subject": "Checking progress",
+      "body": "Has there been any progress on SR-40155? A brief update would be appreciated.",
+      "category": "simple_status",
+      "why": "Routine status question."
+    }
+  ],
+  "open_tickets_export": {
+    "exported_at": "2026-12-11T07:00:00+05:30",
+    "note": "Export of service tickets from the field-service system.",
+    "tickets": [
+      {
+        "ticket": "SR-40087",
+        "product": "Split AC",
+        "status": "scheduled",
+        "visit_date": "2026-12-12",
+        "slot": "14:00-17:00"
+      },
+      {
+        "ticket": "SR-40093",
+        "product": "Front-load washer",
+        "status": "closed",
+        "visit_date": "2026-12-10",
+        "slot": "10:00-13:00"
+      },
+      {
+        "ticket": "SR-40099",
+        "product": "Refrigerator",
+        "status": "scheduled",
+        "visit_date": "2026-12-12",
+        "slot": "10:00-13:00"
+      },
+      {
+        "ticket": "SR-40102",
+        "product": "Chimney",
+        "status": "awaiting_part",
+        "visit_date": null,
+        "slot": null
+      },
+      {
+        "ticket": "SR-40112",
+        "product": "Split AC",
+        "status": "scheduled",
+        "visit_date": "2026-12-11",
+        "slot": "10:00-13:00"
+      },
+      {
+        "ticket": "SR-40118",
+        "product": "Water purifier",
+        "status": "scheduled",
+        "visit_date": "2026-12-13",
+        "slot": "10:00-13:00"
+      },
+      {
+        "ticket": "SR-40126",
+        "product": "Top-load washer",
+        "status": "scheduled",
+        "visit_date": "2026-12-12",
+        "slot": "14:00-17:00"
+      },
+      {
+        "ticket": "SR-40130",
+        "product": "Refrigerator",
+        "status": "unassigned",
+        "visit_date": null,
+        "slot": null
+      },
+      {
+        "ticket": "SR-40133",
+        "product": "Microwave",
+        "status": "scheduled",
+        "visit_date": "2026-12-14",
+        "slot": "14:00-17:00"
+      },
+      {
+        "ticket": "SR-40141",
+        "product": "Front-load washer",
+        "status": "awaiting_documents",
+        "visit_date": null,
+        "slot": null
+      },
+      {
+        "ticket": "SR-40144",
+        "product": "Split AC",
+        "status": "scheduled",
+        "visit_date": "2026-12-12",
+        "slot": "14:00-17:00"
+      },
+      {
+        "ticket": "SR-40155",
+        "product": "Dishwasher",
+        "status": "scheduled",
+        "visit_date": "2026-12-15",
+        "slot": "10:00-13:00"
+      },
+      {
+        "ticket": "SR-39877",
+        "product": "Front-load washer",
+        "status": "closed",
+        "visit_date": "2026-12-04",
+        "slot": "10:00-13:00"
+      }
+    ]
+  }
+}

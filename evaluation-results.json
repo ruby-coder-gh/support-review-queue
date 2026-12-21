@@ -1,0 +1,52 @@
+[
+  {
+    "email_id": "e01",
+    "decision": "review",
+    "reason": "Request needs human review; a status record alone is not enough."
+  },
+  {
+    "email_id": "e02",
+    "decision": "review",
+    "reason": "No single complete service ticket ID found."
+  },
+  {
+    "email_id": "e03",
+    "decision": "review",
+    "reason": "Urgent: appliance safety concern; needs human attention."
+  },
+  {
+    "email_id": "e04",
+    "decision": "review",
+    "reason": "Request needs human review; a status record alone is not enough."
+  },
+  {
+    "email_id": "e05",
+    "decision": "review",
+    "reason": "Cancellation requested; the export cannot cancel a ticket."
+  },
+  {
+    "email_id": "e06",
+    "decision": "review",
+    "reason": "Refund request; no refund records are available."
+  },
+  {
+    "email_id": "e07",
+    "decision": "review",
+    "reason": "Request needs human review; a status record alone is not enough."
+  },
+  {
+    "email_id": "e08",
+    "decision": "review",
+    "reason": "Ticket not found in the export; check the ID and current records."
+  },
+  {
+    "email_id": "e09",
+    "decision": "review",
+    "reason": "Request needs human review; a status record alone is not enough."
+  },
+  {
+    "email_id": "e10",
+    "decision": "review",
+    "reason": "Request needs human review; a status record alone is not enough."
+  }
+]

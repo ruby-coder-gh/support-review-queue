@@ -41,3 +41,10 @@ The sample yields a suggested draft for 6 of 24 messages (25%); all 24 still req
 The tool loads the JSON into memory, indexes tickets by ID, then examines each email. Its work grows roughly with the number of tickets and the total email text. We have not benchmarked it at the client's reported volume of 1,800 emails per week. A real deployment would also need current ticket data, customer verification, secure handling, review workflow, monitoring and evaluation against real, labelled examples.
 
 The [sample dataset](https://hiring.id8devhub.com/datasets/client-inbox.json) was provided with the take-home and states that all names, numbers and tickets are invented. This repository contains no API credentials.
+
+## Further evaluation and operational planning
+
+- [Independent example evaluation](EVALUATION.md): 10 newly generated cases, their labels and the unchanged tool's results. The evaluation reveals both missed draft opportunities and a missed urgency label.
+- [Operational plan and illustrative cost](OPERATIONS.md): the proposed human review workflow, prerequisites for a pilot at 1,800 emails per week, and a clearly stated labor-cost example.
+
+No demo recording is included yet.
