@@ -1,0 +1,128 @@
+[
+  {
+    "email_id": "m01",
+    "decision": "review",
+    "reason": "Request needs human review; a status record alone is not enough."
+  },
+  {
+    "email_id": "m02",
+    "decision": "review",
+    "reason": "Refund request; no refund records are available."
+  },
+  {
+    "email_id": "m03",
+    "decision": "review",
+    "reason": "Complaint or escalation needs human attention."
+  },
+  {
+    "email_id": "m04",
+    "decision": "review",
+    "reason": "Request needs human review; a status record alone is not enough."
+  },
+  {
+    "email_id": "m05",
+    "decision": "draft",
+    "reason": "Simple status request matched to a scheduled ticket; verify the current status before replying.",
+    "draft": "Hello,\n\nAccording to the service record exported at 2026-12-11T07:00:00+05:30, SR-40087 was scheduled for 2026-12-12, 14:00-17:00. This information may have changed since then.\n\nThank you."
+  },
+  {
+    "email_id": "m06",
+    "decision": "review",
+    "reason": "Supplier payment request; route to the accounts team."
+  },
+  {
+    "email_id": "m07",
+    "decision": "review",
+    "reason": "Follow-up or unresolved issue needs human attention."
+  },
+  {
+    "email_id": "m08",
+    "decision": "review",
+    "reason": "Sensitive information or documents mentioned; review securely."
+  },
+  {
+    "email_id": "m09",
+    "decision": "draft",
+    "reason": "Simple status request matched to a scheduled ticket; verify the current status before replying.",
+    "draft": "Hello,\n\nAccording to the service record exported at 2026-12-11T07:00:00+05:30, SR-40155 was scheduled for 2026-12-15, 10:00-13:00. This information may have changed since then.\n\nThank you."
+  },
+  {
+    "email_id": "m10",
+    "decision": "draft",
+    "reason": "Simple status request matched to a ticket awaiting a part; verify the current status before replying.",
+    "draft": "Hello,\n\nAccording to the service record exported at 2026-12-11T07:00:00+05:30, SR-40102 was awaiting a part, and no visit date was recorded. This information may have changed since then.\n\nThank you."
+  },
+  {
+    "email_id": "m11",
+    "decision": "review",
+    "reason": "Urgent: appliance safety concern; needs human attention."
+  },
+  {
+    "email_id": "m12",
+    "decision": "draft",
+    "reason": "Simple status request matched to a scheduled ticket; verify the current status before replying.",
+    "draft": "Hello,\n\nAccording to the service record exported at 2026-12-11T07:00:00+05:30, SR-40099 was scheduled for 2026-12-12, 10:00-13:00. This information may have changed since then.\n\nThank you."
+  },
+  {
+    "email_id": "m13",
+    "decision": "review",
+    "reason": "Cancellation requested; the export cannot cancel a ticket."
+  },
+  {
+    "email_id": "m14",
+    "decision": "review",
+    "reason": "No single complete service ticket ID found."
+  },
+  {
+    "email_id": "m15",
+    "decision": "review",
+    "reason": "Follow-up or unresolved issue needs human attention."
+  },
+  {
+    "email_id": "m16",
+    "decision": "review",
+    "reason": "Partnership inquiry; route to the appropriate team."
+  },
+  {
+    "email_id": "m17",
+    "decision": "draft",
+    "reason": "Simple status request matched to a scheduled ticket; verify the current status before replying.",
+    "draft": "Hello,\n\nAccording to the service record exported at 2026-12-11T07:00:00+05:30, SR-40144 was scheduled for 2026-12-12, 14:00-17:00. This information may have changed since then.\n\nThank you."
+  },
+  {
+    "email_id": "m18",
+    "decision": "review",
+    "reason": "Refund request; no refund records are available."
+  },
+  {
+    "email_id": "m19",
+    "decision": "draft",
+    "reason": "Simple status request matched to a scheduled ticket; verify the current status before replying.",
+    "draft": "Hello,\n\nAccording to the service record exported at 2026-12-11T07:00:00+05:30, SR-40118 was scheduled for 2026-12-13, 10:00-13:00. This information may have changed since then.\n\nThank you."
+  },
+  {
+    "email_id": "m20",
+    "decision": "review",
+    "reason": "Complaint or escalation needs human attention."
+  },
+  {
+    "email_id": "m21",
+    "decision": "review",
+    "reason": "Ticket not found in the export; check the ID and current records."
+  },
+  {
+    "email_id": "m22",
+    "decision": "review",
+    "reason": "Follow-up or unresolved issue needs human attention."
+  },
+  {
+    "email_id": "m23",
+    "decision": "review",
+    "reason": "Installation request; a person needs to advise on booking."
+  },
+  {
+    "email_id": "m24",
+    "decision": "review",
+    "reason": "No single complete service ticket ID found."
+  }
+]
