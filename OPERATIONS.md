@@ -61,3 +61,18 @@ These are assumptions, not measurements. Actual token usage, retries, built-in t
 The same 60-second manual and 45-second human-reviewed usable-draft assumptions apply. At these assumed rates the break-even usable-draft rate is approximately 28%. The numbers reflect the value of capacity freed, not necessarily a cash payroll reduction; setup and error costs are excluded.
 
 A proposed API agent would call only a read-only ticket lookup, with the application enforcing sender authorization and data freshness outside the model. People would still review all drafts. Evaluate the model on representative human-labelled examples, especially missed urgent cases and fabricated claims, and measure actual agent time before using any savings figure for planning.
+
+## User-proposed automated-reply scenario
+
+A future system could attempt automatic replies for eligible low-risk cases, with more complex cases escalated. The current tool does not send emails or call an API, and these rates are **not tested or projected**. The $10/hour used above is an illustrative staff-time rate, not an extra charge per email.
+
+Using the same 1,800 emails/week, $20/week system cost and $0.81/week model-token assumption, these hypothetical upper bounds show what would happen if automated cases required zero human time:
+
+| Scenario | Human time/week | Illustrative total/week | Compared with $300 manual baseline |
+| --- | ---: | ---: | ---: |
+| 90% automated, 10% escalated | 3 hours | $50.81 | $249.19 less |
+| 100% automated, no human time | 0 hours | $20.81 | $279.19 less |
+
+The 90% scenario assumes 180 escalated emails each take one minute at $10/hour. Neither calculation includes development, supervision, audit, security, quality failures, rework or incident costs. These are not evidence of actual savings; staff capacity freed may not reduce payroll. The existing evaluation missed an urgency label, so 100% automatic handling would be an especially unsupported assumption.
+
+Before considering automatic replies, run a no-send evaluation on representative human-labelled cases. Maintain human handling for safety issues, complaints, refunds, cancellations, unverified identities and other uncertain cases. Consider any limited automatic pilot only for verified low-risk cases after client approval and agreed quality thresholds, with monitoring and a way to stop it.
