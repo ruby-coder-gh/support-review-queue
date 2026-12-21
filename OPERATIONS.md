@@ -39,3 +39,25 @@ These are values of staff time, not guaranteed cash savings. If the same three s
 ## A realistic next step
 
 Collect a representative labelled sample and compare agent handling with and without drafts while nothing is sent automatically. Review mistakes with the support team, particularly missed urgent cases, incorrect customer-specific details and drafts that require substantial editing. Decide whether to expand only after the team has evidence that quality is acceptable and the workflow helps.
+
+## Optional API scenario: GPT-6 Luna
+
+For a future prototype, OpenAI lists `gpt-6-luna` as a cost-efficient model for focused, high-volume tasks and supports function calling through the Responses API. At the [published standard rates](https://developers.openai.com/api/docs/models/gpt-6-luna), text input costs $0.10 per million tokens and output costs $0.50 per million tokens (checked 21 December 2026). Availability depends on the client's API account. The current tool does **not** use an API or this model.
+
+For illustration only, suppose all 1,800 weekly emails use an average of 2,000 total input tokens and 500 total output tokens each, including all model calls, tool-call exchanges, and any reasoning tokens. At those standard rates, without cache discounts or extras:
+
+- Input: `1,800 × 2,000 ÷ 1,000,000 × $0.10 = $0.36/week`.
+- Output: `1,800 × 500 ÷ 1,000,000 × $0.50 = $0.45/week`.
+- Estimated model tokens: **$0.81/week** (about $3.51/month at 52 ÷ 12 weeks/month).
+
+These are assumptions, not measurements. Actual token usage, retries, built-in tools, processing tier, data residency, integration, hosting and security can change the cost; account access and actual billing must be checked. The estimate assumes the same $20/week additional system cost used above and no other additional charges.
+
+| Hypothetical usable-draft rate | Agent hours/week | Staff-time value | System + Luna model | Total/week | Compared with $300 manual baseline |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 25% | 28.125 | $281.25 | $20.81 | $302.06 | $2.06 more |
+| 50% | 26.25 | $262.50 | $20.81 | $283.31 | $16.69 less |
+| 75% | 24.375 | $243.75 | $20.81 | $264.56 | $35.44 less |
+
+The same 60-second manual and 45-second human-reviewed usable-draft assumptions apply. At these assumed rates the break-even usable-draft rate is approximately 28%. The numbers reflect the value of capacity freed, not necessarily a cash payroll reduction; setup and error costs are excluded.
+
+A proposed API agent would call only a read-only ticket lookup, with the application enforcing sender authorization and data freshness outside the model. People would still review all drafts. Evaluate the model on representative human-labelled examples, especially missed urgent cases and fabricated claims, and measure actual agent time before using any savings figure for planning.
