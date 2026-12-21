@@ -1,6 +1,6 @@
 # Support review queue
 
-**[Open the two-page reviewer summary (PDF)](REVIEWER_SUMMARY.pdf)** - project overview, sample results, evaluation findings and illustrative costs.
+**[Open the visual reviewer guide (PDF)](REVIEWER_SUMMARY.pdf)** - workflow diagrams, evaluation findings, cost scenarios and a proposed monitoring plan.
 
 A small, local Python tool that turns the supplied fictional inbox into a review queue. It suggests a draft for a small set of straightforward ticket-status requests and flags all other messages for a person. **Every draft requires review; the tool cannot send emails or update tickets.**
 
